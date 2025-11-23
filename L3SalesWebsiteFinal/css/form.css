@@ -1,0 +1,166 @@
+/* wrapper for submit and back buttons */
+main .btn-box {
+    width: 100%;
+    margin: 30px auto;
+    text-align: center;
+}
+
+/* centers and limits width for form pages */
+main .form-container {
+    max-width: 900px;      
+    margin: 0 auto;        
+    padding: 1rem;
+    box-sizing: border-box;
+}
+
+main .form-container form {
+    width: 60%;
+}
+
+main .btn-box .sub-btn {
+    display: block;
+    margin: 2rem auto 0;
+    color: var(--color-primary);
+    text-decoration: none;
+}
+
+/* button layout for my view/edit/delete */
+.button {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 2rem;
+
+    color: var(--color-white) !important;
+    padding: 0.6rem;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 0.9rem;
+    font-weight: 500;
+    text-align: center;
+    transition: 200ms ease;
+}
+
+.form-container select {
+  width: 100%;
+  border: 0;
+  border-bottom: 1px solid var(--color-dark-variant);
+  padding: .75rem 0;
+  background: transparent;
+  font-size: 1rem;
+  color: var(--color-dark);
+  box-sizing: border-box;
+}
+
+
+.view-card {
+  background: var(--color-white);
+  border-radius: 16px;
+  padding: 32px;
+  max-width: 900px;
+  margin: auto;
+  font-family: inherit;
+  box-shadow: var(--color-box-shadow);
+}
+
+.view-card .view-field {
+  display: grid;
+  grid-template-columns: 220px 1fr;
+  gap: 20px;
+  padding: 16px 0;
+  align-items: start;
+}
+
+.view-card h2 {
+  font-size: 1rem;
+  font-weight: 700;
+  margin: 0;
+  color: var(--color-dark);
+  line-height: 1.3;
+}
+
+.view-card p {
+  margin: 0;
+  color: var(--color-dark-variant);
+  line-height: 1.6;
+  word-break: break-word;
+  overflow-wrap: anywhere;
+  hyphens: auto;
+}
+
+/* reusable success message for create/edit/delete */
+.success-message {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  gap: .75rem;
+  align-items: center;
+  padding: .85rem 1rem;
+  border-radius: 10px;
+  border: 3px solid var(--color-success);
+  box-shadow: var(--color-box-shadow);
+  background: var(--color-white);
+  color: var(--color-dark);
+  font-size: .95rem;
+  line-height: 1.35;
+  margin-bottom: 10px;
+  animation: alert-pop .18s ease-out;
+}
+
+.fail-message {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  gap: .75rem;
+  align-items: center;
+  padding: .85rem 1rem;
+  border-radius: 10px;
+  border: 3px solid var(--color-danger);
+  box-shadow: var(--color-box-shadow);
+  background: var(--color-white);
+  color: var(--color-dark);
+  font-size: .95rem;
+  line-height: 1.35;
+  margin-bottom: 10px;
+  animation: alert-pop .18s ease-out;
+}
+
+/* button color and hover variations */
+.add-button  { 
+    background: var(--color-primary)  
+}
+
+.view-button  { 
+    background: var(--color-info-dark)  
+}
+
+.edit-button { 
+    background: var(--color-warning)  
+}
+
+.delete-button { 
+    background: var(--color-danger)  
+}
+
+.convert-button  { 
+    background: var(--color-success)  
+}
+
+.add-button:hover  { 
+    background: var(--color-primary-variant)  
+}
+
+.view-button:hover  { 
+    background: var(--color-info-light) 
+}
+
+.edit-button:hover { 
+    background: var(--color-warning-variant)  
+}
+
+.delete-button:hover {
+    background: var(--color-danger-variant)  
+}
+
+.convert-button:hover  { 
+    background: var(--color-success-variant)  
+}
